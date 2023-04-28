@@ -23,6 +23,8 @@ src
 - utils (localstorage, validator, token 관리)
 - routes
 ```
+앞으로 프로젝트 진행을 위해 최소한의 디렉토리 구조와 약속을 정했고, @types(타입 관련 파일 관리), apis(api 로직 관리), hooks(custom hook 관리), pages(페이지 단위의 컴포넌트 관리), components(페이지 보다 작은 단위의 컴포넌트 관리), utils(기능 관련 로직 관리)의 폴더로 각 역할에 따라 파일을 관리하기로 했습니다. 프로젝트 별로 더 필요한 디렉토리는 개발 단계에서 추가로 논의하여 생성하기로 결정했습니다.
+
 
 ### 2-2. 기능
 
