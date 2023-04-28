@@ -1,6 +1,3 @@
-# pre-onboarding-10th-1-9 wiki 📝
-
-
 ## 1. 사전 과제 결과 공유
 <a href="https://github.com/wanted-pre-onboarding-team-9/pre-onboarding-10th-1-9/files/11353906/default.pdf" target="_blank">원티드 프리온보딩 사전 과제 결과 공유 및 리뷰.pdf</a>
 
